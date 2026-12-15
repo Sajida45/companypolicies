@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company Policy Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <h1>Company Policy Assistant</h1>
+      <p>Ask questions about HR and IT policies.</p>
+    </header>
+    <div id="messages" class="messages" aria-live="polite">
+      <div class="msg bot">Hi! Ask me anything about our company policies.</div>
+    </div>
+    <form id="form" autocomplete="off">
+      <input id="input" type="text" placeholder="Type your question..." required>
+      <button type="submit" id="send">Send</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
